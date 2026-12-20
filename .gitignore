@@ -1,0 +1,49 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Private credentials and environment variables
+credentials.json
+token*.json
+client_secret*.json
+.env
+.env.*
+
+# Private JARVIS information
+jarvis_memory*.json
+jarvis_facts.json
+pending_approvals*.json
+jarvis_audit_checkpoint.json
+jarvis_process.lock
+
+# Databases and database backups
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Backups and old code versions
+backups/
+*.bak
+*_backup*.py
+*_before_*.py
+*_broken*.py
+*_damaged*.py
+*_corrected.py
+*_incomplete*.py
+*_repaired*.py
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+# Additional test and runtime files
+*_checkpoint.json
+jarvis_*.json
+*_temp.py
+*_after_*.py
